@@ -1,8 +1,6 @@
 # Minimizing Cumulative Width in Chronological Tree Layouts
 
-**Author**  Pranav Krishnapuram
-
-**[Read the paper](chronological-tree-layouts.pdf)** · [View the results](multi-agent-layout-results.png) · [Inspect the Lean proofs](ChronologicalLayouts.lean)
+[View the results](multi-agent-layout-results.png) · [Inspect the Lean proofs](ChronologicalLayouts.lean)
 
 In a chronological conversation, each message occupies a fixed row. Replies to the same parent can receive their columns in different orders. This study asks how much space the diagram needs and whether a compact diagram can also keep successive messages from the same agent close together.
 
@@ -36,6 +34,6 @@ The formal proofs use explicit row properties and example formulas. They cover s
 
 ## Contributions and software
 
-Pranav Krishnapuram selected and refined the research question and edited the exposition. The mathematical exploration and computational work were AI-led. Astra 6.3 assisted with the manuscript. ChatGPT implemented and checked the multi-agent simulations and developed the Lean proofs. The paper explains the scope of verification and individual contributions.
+The author selected and refined the research question and edited the exposition. The mathematical exploration and computational work were AI-led. Astra 6.3 assisted with the manuscript. ChatGPT implemented and checked the multi-agent simulations and developed the Lean proofs. The paper explains the scope of verification and individual contributions.
 
 The benchmark incorporates software by Anton Geraschenko and other upstream contributors. Original notices are retained in the clauctl license and renderdag license inside the benchmark archive.
